@@ -6,6 +6,7 @@ Ire allows you to make a draw for a McMahon Go tournament. It is intended for us
 ###Vocabulary
 * **effective rating**: A player in the top group, or with a rating below the rating floor, will have their rating changed for the purposes of the pairing, the effective rating is the value it will be changed to.
 * **grade width**: In GoR this is normally 100 points, and the value considered to be equal to 1 stone in strength. It is used in the assignment of MMS and the calculation of handicap stones.
+* **handicap policy**: the number of stones to deduct from the default handicap.
 * **McMahon Score**: Abbreviated to MMS, this is equal to your starting position plus the number of wins, plus half the number of draws and byes you have. The starting position is determined by your rating and the grade width.
 * **MOS**: A tiebreaker. This is the _main sum_ of your opponent's MMS. The highest and lowest opponent's score are dropped. In the case of byes, an average from actual opponents will be used.
 * **rating bar**: This is the rating above which all players, excepting those who have to take a bye, are placed in the top group.
