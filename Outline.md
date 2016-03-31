@@ -1,13 +1,13 @@
 ## Results Files
 
-The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding. When reading in data, a result can be [1|0.5|0] 
+The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding. When reading in data, a result can be 1 , 0.5 or 0 .
 As usual we apply GIGO.
 
-Round 1
-#	White	Result	Black	Handicap
-1	Davis.A(1)	?:?	Jones.B(2)	0
-2	Davis.C(3)	?:?	Evans.D(4)	0
-[a] [name]([seed])	[result]:[result]	[name]([seed])	[handicap]
+`Round 1`
+`#	White	Result	Black	Handicap`
+`1	Davis.A(1)	?:?	Jones.B(2)	0`
+`2	Davis.C(3)	?:?	Evans.D(4)	0`
+`[a] [name]([seed])	[result]:[result]	[name]([seed])	[handicap]`
 
 ## Handicap
 
