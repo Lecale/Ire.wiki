@@ -1,13 +1,16 @@
+## GIGO
+
+I am a strong believer in GIGO, so know that if you input junk into Ire we will proudly output junk.
+
 ## Results Files
 
-The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding. When reading in data, a result can be 1 , 0.5 or 0 .
-As usual we apply GIGO.
+The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding (which is shown in brackets). When reading in data, a result can be 1 , 0.5 or 0 . Later on we will add some additional parameters to indicate Forfeit.
 
 Round 1  
 Bd	White	Result	Black	Handicap  
 1	Davis.A(1)	?:?	Jones.B(2)	0  
 2	Davis.C(3)	?:?	Evans.D(4)	0  
-[a] [name]([seed])	[result]:[result]	[name]([seed])	[handicap]  
+
 
 ## Handicap
 
@@ -25,14 +28,27 @@ D.Feldmann	1111 	96
 
 Ranges(MMS): 1899-1701 (99) 1700-1501 (98) 1500-1301 (97) 1300-1101 (96) 
 
-Colmez:Zemor 0 stones (top bar=no else 100-97-1=1 stone)  
-Donzet:Zemor 1 stone (99-97-1=1)  
-Feldmann:Donzet	2 stones (99-96-1=2)  
+Colmez:Zemor 0 stones (permit handicap above top bar=no, otherwise 100-97-1=1 handicap)  
+Donzet:Zemor 1 stone (99-97-1=1 handicap)  
+Feldmann:Donzet	2 stones (99-96-1=2 handicap)  
 
-It is vary rare to see a tournament where handicap above the bar exists, but it is not impossible  
+It is vary rare to see a tournament where handicap above the bar exists, but it is not impossible. Therefore, you have the option to allow it in Ire. The default maximum handicap is 9, because this is the cut off in terms of having a game rated.
 
-##Tiebreakers
+## Tiebreakers
 
-Regarding tiebreakers, we don't support the nutcase ones. Our recomendation is MOS (similar to Median in Chess, and also known as SOS-2) then SOS (Chess players know it as Solkoff). 
-What do we do if somebody took a bye? Well first off, every player taking a bye gets a half point added to their MMS. Then we say that your imaginary opponent is the average of all your other opponents. Once we've constructed the imaginary opponent, then we make MOS calculations.
-Direct Comparison will never be implemented. Never.
+Regarding tiebreakers, our recommendation is MOS (similar to Median in Chess, and also known as SOS-2) then SOS (Chess players know it as Solkoff). 
+What do we do if somebody took a bye? Well first off, every player taking a bye gets a half point added to their MMS. Then we say that your imaginary opponent is the average of all your other opponents. Once we've constructed the imaginary opponent, then we make MOS calculations.   
+At some point I plan to introduce SODOS, but there are no plans to introduce any other tiebreaker. 
+
+## The Bar
+
+If you look around the internet, you can find some recommendations for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. If you have a situation where 2 or more players have the same rating, and you have to arbitrarily exclude one of them to make an even number, then just alter their rating in the initial input file.
+
+## File Structure
+
+Here is the expected directory structure of a tournament with 3 rounds  
+todo
+
+## 
+
+  
