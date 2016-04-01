@@ -7,9 +7,10 @@ Ire allows you to make a draw for a McMahon Go tournament. It is intended for us
 * **effective rating**: A player in the top group, or with a rating below the rating floor, will have their rating changed for the purposes of the pairing, the effective rating is the value it will be changed to.
 * **grade width**: In GoR this is normally 100 points, and the value considered to be equal to 1 stone in strength. It is used in the assignment of MMS and the calculation of handicap stones.
 * **handicap policy**: the number of stones to deduct from the default handicap.
+* **maximum handicap**: In europe, games over 9 handicap stones are not counted towards ratings. So by default this parameter is 9, but you can change it.
 * **McMahon Score**: Abbreviated to MMS, this is equal to your starting position plus the number of wins, plus half the number of draws and byes you have. The starting position is determined by your rating and the grade width.
-* **MOS**: A tiebreaker. This is the _main sum_ of your opponent's MMS. The highest and lowest opponent's score are dropped. In the case of byes, an average from actual opponents will be used.
+* **MOS**: A tiebreaker. This is the _Most_ Of your opponent's MMS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used.
 * **rating bar**: This is the rating above which all players, excepting those who have to take a bye, are placed in the top group.
 * **rating floor**: The lowest rating to be allowed. If we choose to have a rating floor, then any player with a lower rating has their rating reset to the value of the rating floor.
 * **SOS**: A tiebreaker. This is the sum of your opponent's MMS. In the case of byes, an average from actual opponents will be used.
-* **top group**: The group of players who should be able to win the tournament. All other players would start with a lower McMahon score.
+* **top group**: The group of players who should be able to win the tournament. All other players would start with a lower McMahon score. Normally players in the top group are forbidden from playing a handicap game, but you can change this setting.
