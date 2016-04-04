@@ -1,0 +1,1 @@
+We support exactly 3 types of pairing strategies.
