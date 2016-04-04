@@ -1,1 +1,11 @@
-We support exactly 3 types of pairing strategies.
+In a Chess Tournament you'll normally have a Swiss system, where the whole field starts off together in one even group. In a Go tournament we use a McMahon system, this entails dividing the field into lots of little sub groups to start off with. A McMahon tournament with 1 starting group is then the same as a Swiss tournament. How do we pair players, well we have 3 strategies, simple pairing, fold pairing, and split pairing. Before we explain those, let's just say a word about the Bye allocation. In Swiss you'll generally see this done from the middle player. In our McMahon set-up, I took the decision to do it from the bottom player, because it should interefere with the draw less. I feel a bit a mean for doing so though!
+
+### Simple Pairing
+
+Here we don't consider tiebreaks or seedings when making a draw. Starting with the top player, we simply pick an opponent from the same MMS group. If none is available, we look in the next group down. 
+
+### Fold Pairing
+
+Imagine a top group with players in order  1 2 3 4 5 6 7 8. We (literally) fold the group and pair accordingly (1,8) (2,7) (3,6) (4,5). So the top player is always playing the weakest opponent in his group. If there is no valid opponent in his group, we perform the same procedure in the next group down.
+
+### Split Pairing
