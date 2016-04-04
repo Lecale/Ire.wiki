@@ -47,8 +47,17 @@ If you look around the internet, you can find some recommendations for the size 
 ## File Structure
 
 Here is the expected directory structure of a tournament with 3 rounds  
-todo
+Players.txt
+Round1Results.txt
+Round1Standings.txt
+Round2Results.txt
+Round2Standings.txt
+Round3Results.txt
+Round3Standings.txt
+Settings.txt
+TournamentName.h9
 
-## 
+## Pairing Theory
+Sorry but this has its own page in the wiki
 
   
