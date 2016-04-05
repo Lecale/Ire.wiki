@@ -10,3 +10,9 @@ Imagine a top group with players in order  1 2 3 4 5 6 7 8. We (literally) fold 
 
 ### Split Pairing
 Imagine a top group with players in order  1 2 3 4 5 6 7 8. We split it into two sections: low and high and pair top low with top high. So we would have (1,5) (2,6) (3,7) (4,8). The small details are the same as in Fold Pairing.
+
+We take absolutely no account of the following:
+* the number of handicap stones a game will have.
+* the personal relationship of any 2 players.
+* the club or country players profess to be from.
+* the number of games with white or black any one player has. 
