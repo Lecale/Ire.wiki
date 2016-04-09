@@ -36,13 +36,13 @@ It is vary rare to see a tournament where handicap above the bar exists, but it 
 
 ## Tiebreakers
 
-Regarding tiebreakers, our recommendation is MOS (similar to Median in Chess, and also known as SOS-2) then SOS (Chess players know it as Solkoff). 
+Regarding tiebreakers, provided you have enough rounds, then our recommendation is MOS (similar to Median in Chess, and also known as SOS-2) then SOS (Chess players know it as Solkoff).    
 What do we do if somebody took a bye? Well first off, every player taking a bye gets a half point added to their MMS. Then we say that your imaginary opponent is the average of all your other opponents. Once we've constructed the imaginary opponent, then we make MOS calculations.   
-At some point I plan to introduce SODOS, but there are no plans to introduce any other tiebreaker. 
+At some point I plan to introduce the SODOS tiebreaker, but there are absolutely no plans to introduce any other tiebreaker. 
 
 ## The Bar
 
-If you look around the internet, you can find some recommendations for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. If you have a situation where 2 or more players have the same rating, and you have to arbitrarily exclude one of them to make an even number, then just alter their rating in the initial input file.
+If you look around the internet, you can find some [recommendations](http://senseis.xmp.net/?McMahonPairing%2FBarTheory) for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. If you have a situation where 2 or more players have the same rating, and you have to arbitrarily exclude one of them to make an even number, then just alter the rating of one of the players in the initial input file.
 
 ## File Structure
 
@@ -54,6 +54,7 @@ Round2Results.txt
 Round2Standings.txt
 Round3Results.txt
 Round3Standings.txt
+Round3Standings.html
 Settings.txt
 TournamentName.h9
 
