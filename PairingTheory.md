@@ -1,4 +1,4 @@
-In a Chess Tournament you'll normally have a Swiss system, where the whole field starts off together in one even group. In a Go tournament we use a McMahon system, this entails dividing the field into lots of little sub groups to start off with. A McMahon tournament with 1 starting group is then the same as a Swiss tournament. How do we pair players, well we have 3 strategies, simple pairing, fold pairing, and split pairing. Before we explain those, let's just say a word about the Bye allocation. In Swiss you'll generally see this done from the middle player. In our McMahon set-up, I took the decision to do it from the bottom player, because it should interefere with the draw less. I feel a bit a mean for doing so though!
+In a Chess Tournament you'll normally have a Swiss system, where the whole field starts off together in one even group. In a Go tournament we use a McMahon system, this entails dividing the field into lots of little sub groups to start off with. A McMahon tournament with 1 starting group is then the same as a Swiss tournament. How do we pair players? Well we have 3 strategies: simple pairing, fold pairing, and split pairing. Before we explain those, let's just say a word about the Bye allocation. In Swiss you'll generally see this done from the middle player. In our McMahon set-up, I took the decision to do it from the bottom player. This is because this way, it should produce a cleaner winner as there is less room for interference mid table. I feel a bit a mean for doing so though!
 
 ### Simple Pairing
 
@@ -11,8 +11,9 @@ Imagine a top group with players in order  1 2 3 4 5 6 7 8. We (literally) fold 
 ### Split Pairing
 Imagine a top group with players in order  1 2 3 4 5 6 7 8. We split it into two sections: low and high and pair top low with top high. So we would have (1,5) (2,6) (3,7) (4,8). The small details are the same as in Fold Pairing.
 
+### Ignored
 We take absolutely no account of the following:
 * the number of handicap stones a game will have.
 * the personal relationship of any 2 players.
 * the club or country players profess to be from.
-* the number of games with white or black any one player has. 
+* the number of games with white or black that any one player has. 
