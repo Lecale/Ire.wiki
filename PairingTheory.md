@@ -9,7 +9,7 @@ Here we don't consider tiebreaks or seedings when making a draw. Starting with t
 Imagine a top group with players in order  1 2 3 4 5 6 7 8. We (literally) fold the group and pair accordingly (1,8) (2,7) (3,6) (4,5). So the top player is always playing the weakest opponent in his group. If there is no valid opponent in his group, we perform the same procedure in the next group down. How do we order the group? Initially with Rating, then by MMS and whichever tiebreakers you chose.
 
 ### Split Pairing
-Imagine a top group with players in order  1 2 3 4 5 6 7 8. We split it into two sections: low and high and pair top low with top high. So we would have (1,5) (2,6) (3,7) (4,8). The small details are the same as in Fold Pairing.
+Imagine a top group with players in order  1 2 3 4 5 6 7 8. We split it into two sections: low and high and pair top low with top high. So we would have (1,5) (2,6) (3,7) (4,8). The wrinkles in the implementation details that follow are then the same as in Fold Pairing.
 
 ### Ignored
 We take absolutely no account of the following:
