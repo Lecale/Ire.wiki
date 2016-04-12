@@ -2,6 +2,10 @@
 
 I am a strong believer in GIGO, so know that if you input junk into Ire we will proudly output junk.
 
+## Interface
+
+Everything you are going to do in this file is done through the terminal/command prompt or (depending on your machine) a text file or some sort of spreadsheet.
+
 ## Results Files
 
 The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding (which is shown in brackets). When reading in data, a result can be 1 , 0.5 or 0 . Later on we will add some additional parameters to indicate Forfeit.
