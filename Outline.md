@@ -47,16 +47,16 @@ If you look around the internet, you can find some [recommendations](http://sens
 ## File Structure
 
 Here is the expected directory structure of a tournament with 3 rounds  
-Players.txt
-Round1Results.txt
-Round1Standings.txt
-Round2Results.txt
-Round2Standings.txt
-Round3Results.txt
-Round3Standings.txt
-Round3Standings.html
-Settings.txt
-TournamentName.h9
+* Players.txt
+* Round1Results.txt
+* Round1Standings.txt
+* Round2Results.txt
+* Round2Standings.txt
+* Round3Results.txt
+* Round3Standings.txt
+* Round3Standings.html
+* Settings.txt
+* TournamentName.h9
 
 ## Pairing Theory
 Sorry but this has its own page in the wiki
