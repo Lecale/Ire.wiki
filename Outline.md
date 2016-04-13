@@ -8,7 +8,20 @@ Everything you are going to do in this file is done through the terminal/command
 
 ## Basic Flow
 
-
+* Start the program from the terminal with a command like "Ire.exe" (on mac I used "mono Ire.exe")
+* Choose a new directory for your tournament
+* Download the latest ratings file from the EGD if needed
+* Enter basic tournament information
+* Enter players into Players.txt - you can take their details from the modified ratings file
+* Set Byes as needed in the file Players.txt
+* Enter the full tournament information in Settings.txt
+* Check the bar details
+* The draw for the first round will be produced
+* Enter the results
+* Update bye or late player information
+* The draw for the next round will be produced
+* Enter the results
+* etc..
 
 ## Results Files
 
