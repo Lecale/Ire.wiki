@@ -88,6 +88,6 @@ Here is the expected directory structure of a tournament with 3 rounds
 * TournamentName.h9
 
 ## Pairing Theory
-Sorry but this has its own page in the wiki
+Sorry but this has its own page in the [wiki](https://github.com/Lecale/Ire/wiki/PairingTheory)
 
   
