@@ -23,6 +23,13 @@ Everything you are going to do in this file is done through the terminal/command
 * Enter the results
 * etc..
 
+## Players File
+
+After we provide the basic tournament details a players.txt file is created. Here you enter the players who have registered for your tournament. If a player has never played in an EGD tournament before, you need to give them a fake EGD pin. To assign a bye to a player, you should enter in the numbers of the round (or rounds) which they will not play in.
+The format of each line is then:    
+Pin,Name,Rating,Club,Country,N1*   where N1 is optional and the round number for a bye to be assigned    
+At the moment it is comma separated, but it may become tab separated.
+
 ## Results Files
 
 The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding (which is shown in brackets). When reading in data, a result can be 1 , 0.5 or 0 . Later on we will add some additional parameters to indicate Forfeit.
@@ -68,6 +75,7 @@ If you look around the internet, you can find some [recommendations](http://sens
 ## File Structure
 
 Here is the expected directory structure of a tournament with 3 rounds  
+* Some EGD files
 * Players.txt
 * Round1Results.txt
 * Round1Standings.txt
