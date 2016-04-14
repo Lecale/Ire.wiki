@@ -64,9 +64,11 @@ It is vary rare to see a tournament where handicap above the bar exists, but it 
 
 ## Tiebreakers
 
-Regarding tiebreakers, provided you have enough rounds, then our recommendation is MOS (similar to Median in Chess, and also known as SOS-2) then SOS (Chess players know it as Solkoff).    
-What do we do if somebody took a bye? Well first off, every player taking a bye gets a half point added to their MMS. Then we say that your imaginary opponent is the average of all your other opponents. Once we've constructed the imaginary opponent, then we make MOS calculations.   
-At some point I plan to introduce the SODOS tiebreaker, but there are absolutely no plans to introduce any other tiebreaker. 
+Regarding tiebreakers, provided you have enough rounds, then our recommendation is MOS (similar to Median in Chess, and also known as SOS-2) then SOS (Chess players know it as Solkoff).At some point I plan to introduce the SODOS tiebreaker, but there are absolutely no plans to introduce any other tiebreaker. 
+    
+What do we do if somebody took a bye? Well first off, every player taking a bye gets a half point added to their MMS. Then we say that your imaginary opponent is the average of all your other opponents. Once we've constructed the imaginary opponent, then we make MOS calculations.    
+
+Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory).
 
 ## The Bar
 
