@@ -72,7 +72,9 @@ Remember that Tiebreakers are used to refine the Draw according to the [PairingT
 
 ## The Bar
 
-If you look around the internet, you can find some [recommendations](http://senseis.xmp.net/?McMahonPairing%2FBarTheory) for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. If you have a situation where 2 or more players have the same rating, and you have to arbitrarily exclude one of them to make an even number, then just alter the rating of one of the players in the initial input file.
+If you look around the internet, you can find some [recommendations](http://senseis.xmp.net/?McMahonPairing%2FBarTheory) for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. In fact, let's be blunter still, if you don't know how to set the bar then you should consider not being the tournament director.    
+
+If you have a situation where 2 or more players have the same rating, and you have to arbitrarily exclude one of them to make an even number, then just alter the rating of one of the players in the initial input file.
 
 ## File Structure
 
