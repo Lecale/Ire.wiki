@@ -12,7 +12,7 @@ Everything you are going to do in this file is done through the terminal/command
 * Choose a new directory for your tournament
 * Download the latest ratings file from the EGD if needed
 * Enter basic tournament information
-* Enter players into Players.txt - you can take their details from the modified ratings file
+* Enter players into Players.txt - you can take their details from the modified ratings file - "egf.txt"
 * Set Byes as needed in the file Players.txt
 * Enter the full tournament information in Settings.txt
 * Check the bar details
@@ -27,8 +27,8 @@ Everything you are going to do in this file is done through the terminal/command
 
 After we provide the basic tournament details a players.txt file is created. Here you enter the players who have registered for your tournament. If a player has never played in an EGD tournament before, you need to give them a fake EGD pin. To assign a bye to a player, you should enter in the numbers of the round (or rounds) which they will not play in.
 The format of each line is then:    
-Pin,Name,Rating,Club,Country,N1*   where N1 is optional and the round number for a bye to be assigned    
-At the moment it is comma separated, but it may become tab separated.
+Pin,Name,Rating,Club,Country,Grade,N1*   where N1 is optional and the round number for a bye to be assigned    
+The fie can be read in as either/or comma or tab separated.
 
 ## Results Files
 
@@ -70,11 +70,11 @@ What do we do if somebody took a bye? Well first off, every player taking a bye 
 
 How do handicaps enter into the equation? Well, assuming that you allowed them, they are subtracted or added to the MMS of the opponent when considering the values of SOS,MOS, or SODOS.    
 
-Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important, you are defining the draw according to those.
+Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers.
 
 ## The Bar
 
-If you look around the internet, you can find some [recommendations](http://senseis.xmp.net/?McMahonPairing%2FBarTheory) for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. In fact, let's be blunter still, if you don't know how to set the bar then you should consider not being the tournament director.    
+If you look around then you can find some [recommendations](http://senseis.xmp.net/?McMahonPairing%2FBarTheory) for the size of the top group (the players above the bar). Since the circumstances of the tournament can change the size of the bar, we simply don't make subjective suggestions for you. We assume that you, as a tournament director, are competent enough to set a reasonable value for the bar. In fact, let's be blunter still, if you don't know how to set the bar then you should consider not being the tournament director.    
 
 If you have a situation where 2 or more players have the same rating, and you have to arbitrarily exclude one of them to make an even number, then just alter the rating of one of the players in the initial input file.
 
