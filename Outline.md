@@ -81,7 +81,9 @@ If you have a situation where 2 or more players have the same rating, and you ha
 ## File Structure
 
 Here is the expected directory structure of a tournament with 3 rounds  
-* Some EGD files
+* allworld_lp.html
+* egf.txt
+* egzipdata.zip
 * Players.txt
 * Round1Results.txt
 * Round1Standings.txt
