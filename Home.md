@@ -14,4 +14,6 @@ Ire allows you to make a draw for a McMahon Go tournament. It is intended for us
 * **rating floor**: The lowest rating to be allowed. If we choose to have a rating floor, then any player with a lower rating has their rating reset to the value of the rating floor.
 * **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Sonneborn-Berger.
 * **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Solkoff.
-* **top group**: The group of players who should be able to win the tournament. All other players would start with a lower McMahon score. Normally players in the top group are forbidden from playing a handicap game, but you can change this setting.
+* **top group**: The group of players who should be able to win the tournament. All other players would start with a lower McMahon score. Normally players in the top group are forbidden from playing a handicap game, but you can change this setting.    
+
+Having read this, you can now read the [outline](https://github.com/Lecale/Ire/wiki/Outline) page.
