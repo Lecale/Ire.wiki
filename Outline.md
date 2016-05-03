@@ -10,7 +10,7 @@ Everything you are going to do in this file is done through the terminal/command
 
 * Start the program from the terminal with a command like "Ire.exe" (on mac I used "mono Ire.exe")
 * Choose a new directory for your tournament
-* Download the latest ratings file from the EGD if needed
+* Download the latest ratings file from the EGD if needed or [refresh](https://github.com/Lecale/Ire/wiki/Refresh) the players file
 * Enter basic tournament information
 * Enter players into Players.txt - you can take their details from the modified ratings file - "egf.txt"
 * Set Byes as needed in the file Players.txt
