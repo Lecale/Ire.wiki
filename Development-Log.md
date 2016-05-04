@@ -1,5 +1,6 @@
 ## To Do
-* Refresh EGD data from active list or country list
-* Load tournament from directory
-* Purge dead classes
-* Clean code
+* Purge dead classes.
+* Clean code.
+* Make the output files more readable. HTML is supposed to have mark up.
+* Have serialization instead of cack-handed restore from files.
+* Have a GUI (nah forget that).
