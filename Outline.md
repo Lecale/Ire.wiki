@@ -70,7 +70,7 @@ What do we do if somebody took a bye? Well first off, every player taking a bye 
 
 How do handicaps enter into the equation? Well, assuming that you allowed them, they are subtracted or added to the MMS of the opponent when considering the values of SOS, MOS, MDOS, or SODOS.    
 
-Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers.
+Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers. The settings file suggests a max of 3 tiebreakers. You could enter , but that would be a bit silly. 
 
 One other note. It is true that SODOS has a problem with being [variant on origin](http://senseis.xmp.net/?SODOS%2Fdiscussion). Therefore, if the number of wins are not equal, you can have different ordering. In the setup Ire uses, if I am not wrong, it is favouring the player with the most wins. You can basically reverse this preference by choosing MDOS.
 
