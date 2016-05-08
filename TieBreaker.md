@@ -9,3 +9,9 @@ How do handicaps enter into the equation? Well, assuming that you allowed them, 
 Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers. 
 
 One other note. It is true that SODOS has a problem with being [variant on origin](http://senseis.xmp.net/?SODOS%2Fdiscussion). Therefore, if the number of wins are not equal, you can have different ordering. In the setup Ire uses, if I am not wrong, it is favouring the player with the most wins. You can basically reverse this preference by choosing MDOS.
+
+### Definitions
+* **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS.
+* **MOS**: A tiebreaker. This is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. For a very short tournament, such as 3 rounds, this might be unhelpful. In chess it is called Median or Median-Buchholz. Note that in rounds 1 and 2 we set MOS to equal SOS. 
+* **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Sonneborn-Berger.
+* **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Solkoff.
