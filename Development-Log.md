@@ -1,6 +1,7 @@
 ## To Do
-* Purge dead classes.
-* Clean code.
-* Make the output files more readable. HTML is supposed to have mark up.
-* Have serialization instead of cack-handed restore from files.
-* Have a GUI (nah forget that).
+* General tidy up of dead classes, debug, old comments
+* Make the output files more readable. HTML is supposed to have mark up
+* Have serialization instead of cack-handed restore from files
+* Have a GUI (not really)
+* There could be an option to support a Round Robin
+* There could be an option to support AGA ratings and import
