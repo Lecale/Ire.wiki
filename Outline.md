@@ -60,7 +60,9 @@ Colmez:Zemor 0 stones (permit handicap above top bar=no, otherwise 100-97-1=1 ha
 Donzet:Zemor 1 stone (99-97-1=1 handicap)  
 Feldmann:Donzet	2 stones (99-96-1=2 handicap)  
 
-It is vary rare to see a tournament where handicap above the bar exists, but it is not impossible. Therefore, you have the option to allow it in Ire. The default maximum handicap is 9, because this is the cut off in terms of having a game rated.
+It is vary rare to see a tournament where handicap above the bar exists, but it is not impossible. Therefore, you have the option to allow it in Ire. The default maximum handicap is 9, because this is the cut off in terms of having a game rated.    
+
+What about the case of half points from Byes or Ties? Well a difference of 1.5 is treated as a difference of 2 for our purposes.    
 
 ## Tiebreakers
 
