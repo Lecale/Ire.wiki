@@ -1,7 +1,7 @@
 Welcome to the Ire wiki! Here we describe how the little computer program works, or at least how it is supposed to work.
 ### Introduction
 
-Ire allows you to make a draw for a McMahon Go tournament. It is intended for use with the European Go Rating (GoR) system, but it is not impossible to use it for another system. Dan or Kyu grades are not used to pair players, ratings are used to pair players. The user interface is absolutely minimalist, we run off command line and text files. The pairing rules we support are based on FIDE's Swiss pairing rules. To help you understand how things work, we have the next section.
+Ire allows you to make a draw for a McMahon Go tournament. It is intended for use with the European Go Rating (GoR) system, but it is not impossible to use it for another system. Dan or Kyu grades are not used to pair players. Ratings are used to pair players. The user interface is absolutely minimalist, we run off command line and text files. The pairing rules we support are based on FIDE's Swiss pairing rules. To help you understand how things work, we have the next section.
 
 ###Vocabulary
 * **effective rating**: A player in the top group, or with a rating below the rating floor, will have their rating changed for the purposes of the pairing, the effective rating is the value it will be changed to.
