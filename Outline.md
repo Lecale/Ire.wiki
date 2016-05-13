@@ -21,7 +21,8 @@ Everything you are going to do in this file is done through the terminal/command
 * Update bye or late player information
 * The draw for the next round will be produced
 * Enter the results
-* etc..
+* etc..   
+Loading partial or completed tournaments is covered in [Restore](https://github.com/Lecale/Ire/wiki/Restore).
 
 ## Players File
 
@@ -97,6 +98,7 @@ Sorry but this has its own page in the [wiki](https://github.com/Lecale/Ire/wiki
 
 ## Irregular Things
 There are always going to be problems which we did not foresee. A player who doesn't turn up for a round is a good example. You can handle this through manual edit of the results file. Byes will be overridden or enforced on players according to your input there.
+Loading partial or completed tournaments is covered in [Restore](https://github.com/Lecale/Ire/wiki/Restore).
 
 ## EGF File
-We download the EGF All Players History file, which contains just about every player ever in the last 30 years be they living or dead. Don't download this more than you need to. We unzip and parse the file both to remove some useless information from it, and to exclude some fake players from it. 
+We download the EGF All Players History file, which contains just about every player ever in the last 30 years be they living or dead. Please don't download this more often than you need to. We unzip and parse the file both to remove some useless information from it, and to exclude some fake players from it. It is possible to [refresh ratings](https://github.com/Lecale/Ire/wiki/Refresh) selected from an out of date file
