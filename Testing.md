@@ -7,3 +7,8 @@ You will automatically be prompted for this. If you answer "Yes" then you can in
 When you are prompted if you are ready to read in the results you can type "auto". This will fill the RoundNResults.txt file with 45% chance of a win for one player, 8% for a draw, and 2% for a double default.
 
 There are probably more useful testing utilities which could have been included, but they haven't been. Sorry about that.
+
+### Verbose Mode
+To turn on Verbose mode you can enter a new line in the settings.txt file such as    
+Debug True    
+This will let you see lots of additional output in the console. Pairings, seedings, evolution of the draw, all kinds of things you probably have no interest in.
