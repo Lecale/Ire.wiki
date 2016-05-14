@@ -11,4 +11,4 @@ There are probably more useful testing utilities which could have been included,
 ### Verbose Mode
 To turn on Verbose mode you can enter a new line in the settings.txt file such as    
 Debug True    
-This will let you see lots of additional output in the console. Pairings, seedings, evolution of the draw, all kinds of things you probably have no interest in.
+This will let you see lots of additional output in the console. Pairings, seedings, evolution of the draw, all kinds of things you probably have no interest in. You may need to press Return much more often in this mode.
