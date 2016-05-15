@@ -90,6 +90,7 @@ Here is the expected directory structure of a tournament with 3 rounds
 * Round3Results.txt
 * Round3Standings.txt
 * Round3Standings.html
+* RoundStandings.txt
 * Settings.txt
 * TournamentName.h9
 
