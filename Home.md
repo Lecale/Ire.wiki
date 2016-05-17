@@ -10,7 +10,7 @@ Ire allows you to make a draw for a McMahon Go tournament. It is intended for us
 * **maximum handicap**: In Europe, games over 9 handicap stones are not counted towards ratings. So by default this parameter is 9, but you can change it.
 * **McMahon Score**: Abbreviated to MMS, this is equal to your starting position plus the number of wins, plus half the number of draws and byes you have. The starting position is determined by your rating and the grade width.
 * **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS.
-* **MOS**: A tiebreaker. This is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. For a very short tournament, such as 3 rounds, this might be unhelpful. In chess it is called Median or Median-Buchholz.
+* **MOS**: A tiebreaker. Taking a slight liberty, this is the _Median_  Opponent's Score. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. For a very short tournament, such as 3 rounds, this might be unhelpful. In chess it is called Median or Median-Buchholz. It is not SOS-2.
 * **rating bar**: This is the rating above which all players, excepting those who have to take a bye, are placed in the top group.
 * **rating floor**: The lowest rating to be allowed. If we choose to have a rating floor, then any player with a lower rating has their rating reset to the value of the rating floor.
 * **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Sonneborn-Berger.
