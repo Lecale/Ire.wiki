@@ -4,6 +4,7 @@
 * Have serialization instead of cack-handed restore from files
 * Implement TD assignment of 0 bye
 * Implement Monrad (adjacent) pairing
+* Update SODOS to allow Wins to be taken into account
 
 ## Far fetched ideas
 * There could be an option to support a Round Robin
