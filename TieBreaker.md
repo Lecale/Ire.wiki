@@ -8,7 +8,7 @@ How do handicaps enter into the equation? Well, assuming that you allowed them, 
 
 Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers. 
 
-One other note. It is true that SODOS has a problem with being [variant on origin](http://senseis.xmp.net/?SODOS%2Fdiscussion). Therefore, if the number of wins are not equal, you can have different ordering. In the setup Ire uses, if I am not wrong, it is favouring the player with the most wins. You can basically reverse this preference by choosing MDOS.
+One other note. It is true that SODOS has a problem with being [variant on origin](http://senseis.xmp.net/?SODOS%2Fdiscussion). Therefore, if the number of wins are not equal, you can have different ordering. 
 
 ### Definitions
 * **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS.
