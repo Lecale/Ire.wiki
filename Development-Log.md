@@ -3,7 +3,8 @@
 * Make the output files more readable. HTML is supposed to have mark up
 * Have serialization instead of cack-handed restore from files
 * Implement TD assignment of 0 bye
-* Implement Monrad (adjacent) pairing
+* Implement a custom performance rating
+* Use this pRating to compute the OPERA tiebreaker
 
 ## Far fetched ideas
 * There could be an option to support a Round Robin
