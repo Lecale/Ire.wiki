@@ -4,10 +4,10 @@
 **A:** **O**pposition **PE**formance **R**ating **A**verage was the best name I could come up with, sorry about that. It is the average performance rating of your opponent. Performance Rating being their new recalculated Rating after processing the tournament results.
 Performance Rating is most commonly seen as the exit rating after processing your tournament results. However we take the second derivative of that. That is we calculate everyone's exit rating, replace the entry ratings with the exit ratings, and recalculate again.   
 
-**Q:** What good is it?
+**Q:** What good is it?    
 **A:** This is essentially trying to do what SOS does, but with opponent rating instead of MMS. Four wins out of five against a 2000 opposition can be considered as better than as against a 1999 opposition. Not much better of course, but enough to break a tie. Note we don't do decimal points. That is were we draw the line of accuracy.    
 
-**Q:** Does it have any weaknesses?
+**Q:** Does it have any weaknesses?    
 **A:** Yes. Of course it does. Rating is the result of past performance, and we can thus bias the final standings according to that past performance. In that respect OPERA normally uses the effective rating of the players as its starting point. Remember that for effective rating we treat all players above the bar as having the same initial rating, and all those below the floor as having the same initial rating. This reduces the potential bias of past performances, but introduces a new component into the inaccuracy of the initial  ratings.
 
 
@@ -33,6 +33,6 @@ My examination of the winning percentages from the EGD suggested to me that they
 Having changed A I decided there was nothing wrong with changing CON as well. I therefore effectively reduced it by about 50% at higher ratings, though it converges to the original value around 2700. This is effectively reducing the volatility of the rating.The reason for this is because we compute a second derivative. My research showed that correlation of MMS and Entry Rating is lower than correlation of MMS and Exit Rating. Therefore I couldn't conceive that the accuracy of the tiebreaker could be significantly harmed if we reduced the volatility, because we were using a second derivative, and that should still bring us with a reasonable correlation.
 
 ## Formulation
-Between the limits of 200 and 70, A is equal to 200 + ((1900 - Rating(X)) * 0.1625);
-CON is 10 + SQRT( INV*INV + INV ) where INV is 2700 - Rating / 100
-The rest is as discussed above.
+Between the limits of 200 and 70, A is equal to 200 + ((1900 - Rating(X)) * 0.1625);    
+After playing around with a few plots, I set CON as 10 + SQRT( INV*INV + INV ) where INV is 2700 - Rating / 100    
+The rest is as discussed above.    
