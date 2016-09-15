@@ -1,7 +1,8 @@
 ## OPERA Tiebreaker
 
-**Q:**What is this tiebreaker and why does it have a silly name?
-**A:** **O**pposition **PE**formance **R**ating **A**verage was the best name I could come up with, sorry about that. It is the average performance rating of your opponent. Performance Rating being their new recalculated Rating after processing the tournament results.
+**Q:**What is this tiebreaker and why does it have a silly name?    
+**A:** **O**pposition **PE**formance **R**ating **A**verage was the best name I could come up with. Sorry about that. It is the average performance rating of your opponent. Performance Rating being their new recalculated Rating after processing the tournament results.    
+
 Performance Rating is most commonly seen as the exit rating after processing your tournament results. However we take the second derivative of that. That is we calculate everyone's exit rating, replace the entry ratings with the exit ratings, and recalculate again.   
 
 **Q:** What good is it?    
