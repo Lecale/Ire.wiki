@@ -9,13 +9,13 @@ Performance Rating is most commonly seen as the exit rating after processing you
 **A:** This is essentially trying to do what SOS does, but with opponent rating instead of MMS. Four wins out of five against a 2000 opposition can be considered as better than as against a 1999 opposition. Not much better of course, but enough to break a tie. Note we don't do decimal points. That is were we draw the line of accuracy.    
 
 **Q:** Does it have any weaknesses?    
-**A:** Yes. Of course it does. Rating is the result of past performance, and we can thus bias the final standings according to that past performance. In that respect OPERA normally uses the effective rating of the players as its starting point. Remember that for effective rating we treat all players above the bar as having the same initial rating, and all those below the floor as having the same initial rating. This reduces the potential bias of past performances, but introduces a new component into the inaccuracy of the initial  ratings.
+**A:** Yes. Of course it does. Rating is the result of past performance, and we can thus bias the final standings according to that past performance. To reduce that effect we use the second derivative.     
 
 
 ## Background
 
 The European Go Rating system was developed back in 1996, over the years it has seen a few minor tweaks, but never any major changes. Mostly people have messed about with the Tournament Rating Classes and altered the anti-inflation parameter (inf)
-It is based on the Elo system, but takes into account handicaps.     
+It is based on the Elo system, but it takes into account handicap stones.     
 
 The key formula, which are documented at http://europeangodatabase.eu/EGD/EGF_rating_system.php     
 
