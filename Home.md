@@ -6,8 +6,8 @@ Ire allows you to make a draw for a McMahon Go tournament. It is intended for us
 ###Vocabulary
 * **effective rating**: A player in the top group, or with a rating below the rating floor, will have their rating changed for the purposes of the pairing, the effective rating is the value it will be changed to.
 * **grade width**: (or rank width if you prefer) In GoR this is normally 100 points, and the value considered to be equal to 1 stone in strength. It is used in the assignment of MMS and the calculation of handicap stones.
-* **handicap adjustment**: the number of stones to deduct from the default handicap. Normally a 1-dan playing a 2-kyu would be 2 stones.
-* **maximum handicap**: In Europe, games over 9 handicap stones are not counted towards ratings. So by default this parameter is 9, but you can change it.
+* **handicap adjustment**: the number of stones to deduct from the default handicap. Normally a 1-dan playing a 2-kyu would be 2 stones. This value is listed as *handicap policy* in the Settings file.
+* **maximum handicap**: In Europe, games over 9 handicap stones are not counted towards ratings. So by default this parameter is 9, but you can change it. Some programs suggest you add additional komi beyond 9 stones, but we regard this as a deviant practice. 
 * **McMahon Score**: Abbreviated to MMS, this is equal to your starting position plus the number of wins, plus half the number of draws and byes you have. The starting position is determined by your rating and the grade width.
 * **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS.
 * **MOS**: A tiebreaker. Taking a slight liberty, this is the _Median_  Opponent's Score. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. For a very short tournament, such as 3 rounds, this might be unhelpful. In chess it is called Median or Median-Buchholz. It is not SOS-2.
