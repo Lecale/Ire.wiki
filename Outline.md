@@ -40,6 +40,11 @@ Bd	White	Result	Black	Handicap
 1	Davis.A(1)	?:?	Jones.B(2)	0  
 2	Davis.C(3)	?:?	Evans.D(4)	0  
 
+There are 4 results possible
+* 1:0 white win
+* 0:1 black win
+* 0.5:0.5 draw , or possible double bye
+* 0:0 Some kind of double forfeit
 
 ## Handicap
 
