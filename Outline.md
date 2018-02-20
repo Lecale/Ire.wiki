@@ -1,6 +1,6 @@
 ## GIGO
 
-I am a strong believer in GIGO, so know that if you input junk into Ire we will proudly output junk.
+I am a strong believer in GIGO, so know now that if you input junk into Ire we will proudly output junk.
 
 ## Interface
 
@@ -28,8 +28,11 @@ Loading partial or completed tournaments is covered in [Restore](https://github.
 
 After we provide the basic tournament details a players.txt file is created. Here you enter the players who have registered for your tournament. If a player has never played in an EGD tournament before, you need to give them a fake EGD pin. To assign a bye to a player, you should enter in the numbers of the round (or rounds) which they will not play in.
 The format of each line is then:    
-Pin,Name,Rating,Club,Country,Grade,N1*   where N1 is optional and the round number for a bye to be assigned    
-The fie can be read in as either/or comma or tab separated.
+Pin,Name,Rating,Club,Country,Grade,N*   where N is optional and the round number for a bye to be assigned    
+The file can be read in as either/or comma or tab separated.
+
+* As an example, Paal Sannes taking a bye in rounds 1 and 2
+* 10233047,Sannes Paal,2345,Oslo,NO,4d,1,2
 
 ## Results Files
 
