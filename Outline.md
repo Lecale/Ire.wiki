@@ -103,7 +103,8 @@ Here is the expected directory structure of a tournament with 3 rounds
 * TournamentName.h9
 
 ## Pairing Theory
-Sorry but this has its own page in the [wiki](https://github.com/Lecale/Ire/wiki/PairingTheory)
+Sorry but this has its own page in the [wiki](https://github.com/Lecale/Ire/wiki/PairingTheory) , but okay, how about a picture to give a quick reminder     
+![Picture of pairing types with 8 players](https://github.com/Lecale/Ire/blob/master/PairingTypes.PNG)
 
 ## Irregular Things
 There are always going to be problems which we did not foresee. A player who doesn't turn up for a round is a good example. You can handle this through manual edit of the results file. Byes will be overridden or enforced on players according to your input there.
