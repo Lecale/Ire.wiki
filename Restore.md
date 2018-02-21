@@ -8,7 +8,7 @@ Restore lets you load a tournament from 3 different files, then load the complet
 3. init.txt
 
 After reading these, it looks at the results file for each round you have told it to consider.    
-
 After Restore completes, you can make a new draw for the next round to be played.    
 
+How to trigger a Restore? Well just launch Ire in the normal way and direct it to the working folder which you were already using. You will be prompted as to whether or not you want to Restore. If you answer Yes, you will be asked for the number of the last round which was completed. The results up until that point - the end of the last round - will be taken into account. 
 
