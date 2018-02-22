@@ -1,9 +1,11 @@
 ## To Do
-* Safer user interaction at command line
-* Have serialization instead of cack-handed restore from files. Re-examine and debug Restore
+* Safer user interaction at command line (in progress)
+* Re-examine and fully debug Restore mode (in progress)
+* Have serialization instead of ugly restore from files. 
 * Implement TD assignment of a bye worth 0 points
 * Implement Tiebreakers which apply only to the final round. For example, we pair with MMS and SOS, but at the end we sort by MMS SOS AND MDOS
 * Improve documentation (in progress)
+* display fractions instead of floating point in results tables (if possible)
 
 ## Far fetched ideas
 * Utility to populate players.txt by supply of FirstName LastName Country or PIN
