@@ -7,7 +7,13 @@ What do we do if somebody took a bye? Well first off, every player taking a bye 
 
 How do handicaps enter into the equation? Well, assuming that you allowed them, they are subtracted or added to the MMS of the opponent when considering the values of SOS, MOS, MDOS, or SODOS.    
 
-Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers. 
+Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Ire/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers. Having said that, we can also define an additional tiebreaker to apply only after the tournament has finished. This is done by adding the word END after the tiebreaker. As an example:
+
+* Tiebreaker 1: SOS
+* Tiebreaker 2: MOS END
+* Tiebreaker 3: MDOS END
+
+This pairs the tournament according to SOS and MMS. At the end of the tournament we weigh in with 2 additional criteria (out of sheer desperation?) to try to remove any possible chance of a tie occurring.
 
 ### Definitions
 * **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS.
