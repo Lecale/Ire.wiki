@@ -1,8 +1,6 @@
 ## To Do
-* Have serialization instead of ugly restore from files. 
 * Implement TD assignment of a bye worth 0 points
 * Add SOSOS as a Tiebreaker
-* Improve documentation (in progress)
 * display fractions instead of floating point in results tables (?)
 
 ## Far fetched ideas
@@ -12,3 +10,4 @@
 * There could be an option to support FFG (French)ratings and import
 * There could be an option to support AGA (USA) ratings and import
 * Have a GUI (sorry, just joking)
+* Have serialization instead of ugly restore from files. Okay, it isn't far-fetched, but it would be better.
