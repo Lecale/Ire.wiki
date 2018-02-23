@@ -1,6 +1,5 @@
 ## To Do
 * Implement TD assignment of a bye worth 0 points (Tricky!)
-* Add SOSOS as a Tiebreaker
 * display fractions instead of floating point in results tables (?)
 
 ## Far fetched ideas
