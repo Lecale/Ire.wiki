@@ -1,8 +1,10 @@
 ## To Do
-* Safer user interaction at command line (in progress
+* Safer user interaction at command line (in progress, almost done)
 * Have serialization instead of ugly restore from files. 
 * Implement TD assignment of a bye worth 0 points
-* Implement Tiebreakers which apply only to the final round. For example, we pair with MMS and SOS, but at the end we sort by MMS SOS AND MDOS (in progress)
+* Implement Tiebreakers which apply only to (after the final round. For example, we pair with MMS and SOS, but at the end we sort by MMS SOS AND MDOS (in progress)
+* Implement Tiebreakers which apply only during rounds, pair with MMS SOS, at end order with MMS MOS
+* Add SOSOS as a Tiebreaker
 * Improve documentation (in progress)
 * display fractions instead of floating point in results tables (?)
 
