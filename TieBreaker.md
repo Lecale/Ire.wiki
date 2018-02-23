@@ -1,5 +1,7 @@
-Regarding tiebreakers my recommendation is  SOS (Chess players know it as Solkoff), then MOS (similar to Median or Median-Buchholz in Chess)then MDOS (it doesn't have a name in Chess so let's call it Tampere). Remember that MOS needs to have at least 3 rounds before it can exist, because it discards the min and max values. A good document to read on tiebreakers is available [here](http://hard.ware.fi/~tasalo/bass/go/tie_breaker_evaluation.pdf). SODOS (Chess players know this one as Sonneborn-Berger), is also possible, but note that in our implementation we take into account the number of wins first, then we apply pure SODOS. This is because SODOS has a problem with being [variant on origin](http://senseis.xmp.net/?SODOS%2Fdiscussion). Therefore, if the number of wins are not equal, you can have a different ordering. Hence why we solve this by making the sane 'break tie by number of wins first'  option. If you feel like some experimentation then use the [OPERA](https://github.com/Lecale/Ire/wiki/OPERA) tiebreaker, which is ideologically akin to SOS but based around rating points.
-
+A good document to read on tiebreakers is available [here](http://hard.ware.fi/~tasalo/bass/go/tie_breaker_evaluation.pdf). The choice of tiebreakers available in Ire is coloured by my study of the available tiebreaker methods. 
+* I implemented MOS because I believe it can be a useful alternative to, or refinement of, the SOS tiebreaker. 
+* I also implemented MDOS to try to fix some of the problems with SODOS. SODOS has a problem with being [variant on origin](http://senseis.xmp.net/?SODOS%2Fdiscussion). Therefore, if the number of wins are not equal, you can have a different ordering. Hence we have MDOS and a SODOS which first takes into account the number of wins, then reverts to pure SODOS. 
+* By way of experiment I made [OPERA](https://github.com/Lecale/Ire/wiki/OPERA) tiebreaker, which is ideologically akin to SOS but based around rating points. 
 
 Now that we've taken the time to explain all of that, let me tell you a secret. We set the default tiebreaker as SOS. Almost everyone knows what SOS is and it is a straightforwardly decent tiebreaker to use in a McMahon tournament. The settings file has space for 3 tiebreakers by default. Don't feel you have to use all 3. You can actually add a fourth if you're just plain nuts.
     
@@ -13,11 +15,17 @@ Remember that Tiebreakers are used to refine the Draw according to the [PairingT
 * Tiebreaker 2: MOS END
 * Tiebreaker 3: MDOS END
 
-This pairs the tournament according to SOS and MMS. At the end of the tournament we weigh in with 2 additional criteria (out of sheer desperation?) to try to remove any possible chance of a tie occurring.
+This pairs the tournament according to SOS and MMS. At the end of the tournament we weigh in with 2 additional criteria (out of sheer desperation?) to try to remove any possible chance of a tie occurring. Now let me tell you another secret. You can also specify that a tiebreaker only applies to Pairings! An example
+
+* Tiebreaker 1: SOS PAIR
+* Tiebreaker 2: MOS END
+* Tiebreaker 3: MDOS END
+
+So here we used MMS and SOS to build pairings, but in the final ordering we only used MMS, then MOS, then MDOS. Funky eh? Well maybe it is not really especially funky, but don't let that stop you from knowing that this exists and can be used in the program. To sum up, by default a tiebreaker applies to both pairings and end ordering. You can type the keywords PAIR and END to make further distinctions.
 
 ### Definitions
-* **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS.
-* **MOS**: A tiebreaker. This is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. For a very short tournament, such as 3 rounds, this might be unhelpful. In chess it is called Median or Median-Buchholz. Note that in rounds 1 and 2 we set MOS to equal SOS. 
-* **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Sonneborn-Berger. NOTE in our implementation we break ties first by looking at the number of wins to solve the McMahon origin problem.
-* **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called Solkoff.
+* **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS. It might be less confusing if this was named ADOS.
+* **MOS**: A tiebreaker. This is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. For a very short tournament, such as 3 rounds, this might be unhelpful. In chess it is called _Median_ or _Median-Buchholz_. Note that in rounds 1 and 2 we set MOS to equal SOS. 
+* **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Sonneborn-Berger_. NOTE in our implementation we break ties first by looking at the number of wins to solve the McMahon origin problem.
+* **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Solkoff_.
 * **OPERA**: An experimental tiebreaker. This is the average performance rating of your opposition.
