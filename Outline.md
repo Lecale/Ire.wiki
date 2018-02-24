@@ -4,7 +4,7 @@ I am a strong believer in GIGO, so know now that if you input junk into Ire we w
 
 ## Interface
 
-Everything you are going to do in this file is done through the terminal/command prompt or (depending on your machine) a text file or some sort of spreadsheet.
+Everything you are going to do in this file is done through the terminal/command prompt or (depending on your machine) a text file or some sort of spreadsheet. Given that tournaments are normally planned out months in advance, I don't imagine that this lack of sexy graphical user interface poses any real problems. 
 
 ## Basic Flow
 
