@@ -34,6 +34,11 @@ The file can be read in as either/or comma or tab separated.
 * As an example, Paal Sannes taking a bye in rounds 1 and 2
 * 10233047,Sannes Paal,2345,Oslo,NO,4d,1,2
 
+There is a special syntax to autoassign a new player's rating to the EGD rating for that rank
+* First example will set from EGD Rating, Second example sets your own rating
+* 999900,Merciless Ming,*4*dan*,Belfast,IE,4d
+* 999901,Gordon Flash,2350,Belfast,IE,4d
+
 ## Results Files
 
 The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding (which is shown in brackets). When reading in data, a result can be 1 , 0.5 or 0 . Later on we will add some additional parameters to indicate Forfeit.
