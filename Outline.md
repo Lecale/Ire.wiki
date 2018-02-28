@@ -44,9 +44,9 @@ There is a special syntax to autoassign a new player's rating to the EGD rating 
 The results file has the following format. It is possible to manually alter the pairings, but if you want to do this, then you should know that players are identified by their seeding (which is shown in brackets). When reading in data, a result can be 1 , 0.5 or 0 . Later on we will add some additional parameters to indicate Forfeit.
 
 Round 1  
-Bd	White	Result	Black	Handicap  
-1	Davis.A(1)	?:?	Jones.B(2)	0  
-2	Davis.C(3)	?:?	Evans.D(4)	0  
+* `Bd	White	Result	Black	Handicap`  
+* `1	Davis.A(1)	?:?	Jones.B(2)	0`  
+* `2	Davis.C(3)	?:?	Evans.D(4)	0`  
 
 There are 4 results possible
 * 1:0 white win
@@ -114,6 +114,7 @@ Sorry but this has its own page in the [wiki](https://github.com/Lecale/Ire/wiki
 ## Irregular Things
 There are always going to be problems which we did not foresee. A player who doesn't turn up for a round is a good example. You can handle this through manual edit of the results file. Byes will be overridden or enforced on players according to your input there.
 Loading partial or completed tournaments is covered in [Restore](https://github.com/Lecale/Ire/wiki/Restore).
+A further note regarding byes. Normally there is an option to set a Zero point bye or a Half point bye. I have considered implementing this, but am still drawn to the feeling that a zero point bye should normally only apply to the starting rounds, in which case it can be handled by adjusting the rating (subtract the Grade Width) of the player concerned. Deducting half a point from a player who is skipping a round is not a good solution, you also hurt that player's previous opponents. 
 
 ## EGF File
 We download the EGF All Players History file, which contains just about every player ever in the last 30 years be they living or dead. Please don't download this more often than you need to. We unzip and parse the file both to remove some useless information from it, and to exclude some fake players from it. It is possible to [refresh ratings](https://github.com/Lecale/Ire/wiki/Refresh) selected from an out of date file
