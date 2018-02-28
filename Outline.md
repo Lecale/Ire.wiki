@@ -32,12 +32,12 @@ Pin,Name,Rating,Club,Country,Grade,N*   where N is optional and the round number
 The file can be read in as either/or comma or tab separated.
 
 * As an example, Paal Sannes taking a bye in rounds 1 and 2
-* 10233047,Sannes Paal,2345,Oslo,NO,4d,1,2
+* `10233047,Sannes Paal,2345,Oslo,NO,4d,1,2`
 
 There is a special syntax to autoassign a new player's rating to the EGD rating for that rank
 * First example will set from EGD Rating, Second example sets your own rating
-* 999900,Merciless Ming,*4*dan*,Belfast,IE,4d
-* 999901,Gordon Flash,2350,Belfast,IE,4d
+* `999900,Merciless Ming,*4*dan*,Belfast,IE,4d`
+* `999901,Gordon Flash,2350,Belfast,IE,4d`
 
 ## Results Files
 
