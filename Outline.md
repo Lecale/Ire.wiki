@@ -8,7 +8,7 @@ Everything you are going to do in this file is done through the terminal/command
 
 ## Basic Flow
 
-* Start the program from the terminal with a command like "Ire.exe" (on mac I used "mono Ire.exe")
+* Start the program from the terminal with a command like "Ire.exe" 
 * Choose a new directory for your tournament
 * Download the latest ratings file from the EGD if needed or [refresh](https://github.com/Lecale/Ire/wiki/Refresh) the players file
 * Enter basic tournament information, _you must get the number of rounds correct_.
